@@ -1,0 +1,21 @@
+ply
+format binary_little_endian 1.0
+comment Created by Open3D
+element vertex 8
+property double x
+property double y
+property double z
+property uchar red
+property uchar green
+property uchar blue
+end_header
+F”ö_˜¼¿Õ	h"lxª?/n£¼R¿
+Hù_vOj½¿i9Š¡íR¨?’[ÈÝb?
+HùO¯”eˆc½¿ªñÒMb¨?a2U0*©C¿
+Hù<y±7¬»¿v_ë³´ª?ý–»ð”p?
+Hù<4†{¼¿™ã¾ýë|©?™Ÿ ƒ¶M¿
+HùQhM–
+¾¿xñ«c¡£?Ù3ŸÄÚ¸g¿
+Hùz´qÄZ|º¿N^ô¤©?ÆŠLÃðq?
+Hù?Ó„Yð»¿¤_Ãÿ’¨?J'‘õv¥m?
+Hù
